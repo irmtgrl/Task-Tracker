@@ -1,0 +1,17 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello FormController!{% endblock %}
+
+{% block body %}
+    <main>
+        <section class="flex flex-col gap-8 justify-center items-center">
+            {% include('form/greeting.html.twig') %}
+            <button 
+            id="button-create-form"
+            class="bg-lime-800 hover:bg-lime-700">
+                Create New
+            </button>
+        </section>
+        {{ form(form) }}
+    </main>
+{% endblock %}
